@@ -8,6 +8,7 @@ Cada disciplina do curso é organizada em uma pasta própria, contendo notebooks
 #### Ferramentas utilizadas até o momento:
 - Excel
 - Git
+- google-genai v3.6.1
 - Matplotlib
 - Numpy
 - Orange v3.40.0
@@ -16,4 +17,5 @@ Cada disciplina do curso é organizada em uma pasta própria, contendo notebooks
 - Power Query
 - PyCharm 2026.1.1
 - Python 3.11
+- Streamlit v1.57.0
 - WEKA v3.8.7
